@@ -1,0 +1,501 @@
+data,cliente_id,produto,categoria,quantidade,preco_unitario,forma_pagamento,estado,faturamento
+2024-01-01,1051,Monitor,Perifericos,4,1758.12,Boleto,PE,7032.48
+2024-01-02,1092,Mouse,Perifericos,4,2122.87,PIX,CE,8491.48
+2024-01-03,1014,Teclado,Acessorios,3,3770.19,Boleto,CE,11310.57
+2024-01-04,1071,Headset,Acessorios,3,1099.27,Debito,RS,3297.81
+2024-01-05,1060,Cadeira Gamer,Perifericos,4,3503.2,Debito,CE,14012.8
+2024-01-06,1020,Notebook,Informatica,3,1853.63,PIX,BA,5560.89
+2024-01-07,1082,Headset,Perifericos,1,2728.26,Credito,CE,2728.26
+2024-01-08,1086,Cadeira Gamer,Acessorios,3,2864.81,Debito,MG,8594.43
+2024-01-09,1074,Monitor,Informatica,5,1709.18,Boleto,RS,8545.9
+2024-01-10,1074,Headset,Informatica,3,2331.14,Credito,BA,6993.42
+2024-01-11,1087,Notebook,Acessorios,2,1887.99,Credito,PR,3775.98
+2024-01-12,1099,Cadeira Gamer,Acessorios,1,357.64,Debito,PR,357.64
+2024-01-13,1023,Cadeira Gamer,Acessorios,2,1995.39,Debito,PR,3990.78
+2024-01-14,1002,Cadeira Gamer,Perifericos,2,483.4,Credito,PR,966.8
+2024-01-15,1021,Monitor,Perifericos,5,1852.34,Credito,MG,9261.7
+2024-01-16,1052,Headset,Informatica,1,2688.49,PIX,CE,2688.49
+2024-01-17,1001,Monitor,Acessorios,1,2628.4,Boleto,SP,2628.4
+2024-01-18,1087,Mouse,Informatica,1,2998.66,PIX,BA,2998.66
+2024-01-19,1029,Mouse,Informatica,1,473.91,Debito,MG,473.91
+2024-01-20,1037,Headset,Informatica,1,2951.95,PIX,PR,2951.95
+2024-01-21,1001,Monitor,Informatica,5,1439.06,PIX,PE,7195.3
+2024-01-22,1063,Notebook,Acessorios,3,1825.75,PIX,CE,5477.25
+2024-01-23,1059,Cadeira Gamer,Informatica,2,3868.04,PIX,SP,7736.08
+2024-01-24,1020,Cadeira Gamer,Acessorios,1,90.19,Boleto,PE,90.19
+2024-01-25,1032,Headset,Acessorios,3,2668.44,Boleto,RS,8005.32
+2024-01-26,1075,Mouse,Perifericos,3,2714.28,Credito,PE,8142.84
+2024-01-27,1057,Mouse,Acessorios,2,1815.14,Debito,RS,3630.28
+2024-01-28,1021,Cadeira Gamer,Perifericos,5,1104.77,PIX,RS,5523.85
+2024-01-29,1088,Headset,Acessorios,4,1094.3,Credito,PR,4377.2
+2024-01-30,1048,Monitor,Acessorios,4,3982.51,Credito,RS,15930.04
+2024-01-31,1090,Mouse,Acessorios,3,2017.01,Credito,RJ,6051.03
+2024-02-01,1058,Monitor,Perifericos,2,1522.46,Boleto,BA,3044.92
+2024-02-02,1041,Mouse,Perifericos,4,2047.06,PIX,BA,8188.24
+2024-02-03,1091,Mouse,Informatica,3,3028.79,PIX,PR,9086.37
+2024-02-04,1059,Teclado,Perifericos,5,698.62,Debito,RJ,3493.1
+2024-02-05,1079,Mouse,Perifericos,4,2049.98,PIX,PE,8199.92
+2024-02-06,1014,Notebook,Perifericos,3,2666.09,PIX,MG,7998.27
+2024-02-07,1061,Headset,Perifericos,3,4271.2,Credito,PE,12813.6
+2024-02-08,1061,Headset,Informatica,1,1173.75,Debito,CE,1173.75
+2024-02-09,1046,Monitor,Perifericos,5,1648.67,PIX,MG,8243.35
+2024-02-10,1061,Mouse,Acessorios,1,1738.15,Boleto,RS,1738.15
+2024-02-11,1050,Notebook,Acessorios,2,2744.64,PIX,SP,5489.28
+2024-02-12,1054,Monitor,Perifericos,1,1637.46,Credito,MG,1637.46
+2024-02-13,1063,Teclado,Perifericos,1,2424.13,Boleto,SP,2424.13
+2024-02-14,1002,Monitor,Acessorios,4,3528.97,Credito,BA,14115.88
+2024-02-15,1050,Monitor,Acessorios,3,3188.97,PIX,SP,9566.91
+2024-02-16,1006,Mouse,Informatica,5,2036.34,Boleto,BA,10181.7
+2024-02-17,1020,Teclado,Acessorios,1,3895.76,Debito,RJ,3895.76
+2024-02-18,1072,Monitor,Acessorios,5,2533.72,Debito,RJ,12668.6
+2024-02-19,1038,Notebook,Perifericos,1,2452.58,Boleto,PR,2452.58
+2024-02-20,1017,Notebook,Acessorios,2,202.14,Boleto,PR,404.28
+2024-02-21,1003,Headset,Informatica,1,4440.78,Credito,RS,4440.78
+2024-02-22,1088,Teclado,Acessorios,4,597.22,Boleto,MG,2388.88
+2024-02-23,1059,Teclado,Perifericos,3,1078.53,Credito,RS,3235.59
+2024-02-24,1013,Headset,Perifericos,2,280.05,PIX,BA,560.1
+2024-02-25,1008,Monitor,Acessorios,1,2898.01,Credito,RS,2898.01
+2024-02-26,1089,Teclado,Perifericos,5,1049.92,Boleto,SP,5249.6
+2024-02-27,1052,Notebook,Informatica,2,851.05,Boleto,BA,1702.1
+2024-02-28,1001,Notebook,Informatica,2,444.07,PIX,PR,888.14
+2024-02-29,1083,Mouse,Acessorios,1,509.72,Boleto,RJ,509.72
+2024-03-01,1091,Teclado,Acessorios,2,2651.78,Boleto,PR,5303.56
+2024-03-02,1059,Monitor,Acessorios,5,3112.53,Debito,MG,15562.65
+2024-03-03,1070,Headset,Perifericos,2,1818.34,Debito,BA,3636.68
+2024-03-04,1043,Headset,Informatica,5,2185.54,PIX,BA,10927.7
+2024-03-05,1007,Monitor,Informatica,1,3102.56,Credito,SP,3102.56
+2024-03-06,1046,Cadeira Gamer,Perifericos,3,127.34,Debito,MG,382.02
+2024-03-07,1034,Mouse,Informatica,2,1487.93,Credito,RJ,2975.86
+2024-03-08,1077,Headset,Acessorios,3,4380.28,Boleto,PE,13140.84
+2024-03-09,1080,Teclado,Acessorios,5,2631.5,Debito,BA,13157.5
+2024-03-10,1035,Mouse,Acessorios,2,1181.3,PIX,BA,2362.6
+2024-03-11,1049,Teclado,Informatica,4,2371.7,PIX,SP,9486.8
+2024-03-12,1003,Notebook,Acessorios,3,1574.81,PIX,RS,4724.43
+2024-03-13,1001,Mouse,Perifericos,2,2418.49,Debito,CE,4836.98
+2024-03-14,1005,Headset,Perifericos,3,609.55,Credito,RJ,1828.65
+2024-03-15,1053,Mouse,Informatica,2,640.58,Boleto,PR,1281.16
+2024-03-16,1003,Mouse,Perifericos,1,688.76,Credito,MG,688.76
+2024-03-17,1053,Mouse,Perifericos,3,4232.2,Credito,BA,12696.6
+2024-03-18,1092,Cadeira Gamer,Informatica,4,3311.4,Boleto,BA,13245.6
+2024-03-19,1062,Mouse,Acessorios,4,772.6,Boleto,PR,3090.4
+2024-03-20,1017,Teclado,Acessorios,5,888.15,Debito,RJ,4440.75
+2024-03-21,1089,Notebook,Acessorios,2,3302.19,Debito,CE,6604.38
+2024-03-22,1043,Monitor,Informatica,3,744.93,Debito,RS,2234.79
+2024-03-23,1033,Mouse,Perifericos,5,1093.8,Debito,BA,5469.0
+2024-03-24,1073,Headset,Acessorios,3,4336.89,Debito,CE,13010.67
+2024-03-25,1061,Mouse,Acessorios,2,1186.11,Boleto,RJ,2372.22
+2024-03-26,1099,Headset,Informatica,4,2994.26,Credito,PR,11977.04
+2024-03-27,1013,Teclado,Acessorios,1,4404.91,Debito,SP,4404.91
+2024-03-28,1094,Headset,Informatica,4,1715.62,Debito,RS,6862.48
+2024-03-29,1047,Monitor,Perifericos,5,127.95,Credito,MG,639.75
+2024-03-30,1014,Notebook,Informatica,1,1136.46,Debito,BA,1136.46
+2024-03-31,1071,Headset,Informatica,5,3747.4,Credito,RJ,18737.0
+2024-04-01,1077,Headset,Informatica,2,3897.51,Credito,SP,7795.02
+2024-04-02,1086,Notebook,Informatica,1,3469.91,Boleto,MG,3469.91
+2024-04-03,1061,Monitor,Perifericos,5,553.34,PIX,PE,2766.7
+2024-04-04,1039,Mouse,Perifericos,2,3590.02,Boleto,RJ,7180.04
+2024-04-05,1084,Headset,Acessorios,4,4138.12,PIX,RJ,16552.48
+2024-04-06,1079,Notebook,Perifericos,2,2722.71,PIX,MG,5445.42
+2024-04-07,1081,Teclado,Perifericos,3,4236.9,PIX,SP,12710.7
+2024-04-08,1052,Notebook,Acessorios,2,3729.43,Debito,PE,7458.86
+2024-04-09,1023,Teclado,Perifericos,2,3018.02,Boleto,CE,6036.04
+2024-04-10,1025,Monitor,Informatica,3,2618.47,PIX,CE,7855.41
+2024-04-11,1088,Mouse,Informatica,5,1601.15,Credito,PR,8005.75
+2024-04-12,1059,Notebook,Acessorios,5,758.83,Debito,SP,3794.15
+2024-04-13,1040,Cadeira Gamer,Acessorios,2,2742.04,Boleto,RS,5484.08
+2024-04-14,1028,Headset,Acessorios,3,1465.6,PIX,BA,4396.8
+2024-04-15,1014,Monitor,Informatica,3,3905.65,Credito,MG,11716.95
+2024-04-16,1044,Notebook,Perifericos,4,4470.35,Boleto,PR,17881.4
+2024-04-17,1064,Headset,Informatica,5,3398.3,Boleto,PE,16991.5
+2024-04-18,1088,Notebook,Acessorios,1,452.64,Debito,MG,452.64
+2024-04-19,1070,Teclado,Perifericos,5,1334.65,Boleto,MG,6673.25
+2024-04-20,1008,Notebook,Perifericos,5,535.54,Debito,SP,2677.7
+2024-04-21,1087,Cadeira Gamer,Informatica,4,2944.78,PIX,BA,11779.12
+2024-04-22,1000,Notebook,Acessorios,1,3455.1,Debito,RS,3455.1
+2024-04-23,1007,Notebook,Informatica,4,4169.25,Credito,CE,16677.0
+2024-04-24,1087,Cadeira Gamer,Perifericos,1,1999.87,Debito,RJ,1999.87
+2024-04-25,1062,Monitor,Informatica,2,4061.12,Credito,RJ,8122.24
+2024-04-26,1010,Notebook,Informatica,1,3956.62,Debito,MG,3956.62
+2024-04-27,1080,Cadeira Gamer,Acessorios,4,1461.52,Boleto,CE,5846.08
+2024-04-28,1007,Headset,Acessorios,5,3916.61,PIX,CE,19583.05
+2024-04-29,1034,Teclado,Perifericos,1,1721.74,Credito,BA,1721.74
+2024-04-30,1034,Teclado,Informatica,1,1371.07,Debito,PE,1371.07
+2024-05-01,1032,Notebook,Informatica,3,2938.38,Debito,PE,8815.14
+2024-05-02,1004,Monitor,Informatica,5,1511.3,Debito,PR,7556.5
+2024-05-03,1040,Monitor,Perifericos,2,2854.43,Boleto,SP,5708.86
+2024-05-04,1027,Headset,Perifericos,4,2763.75,Boleto,BA,11055.0
+2024-05-05,1006,Notebook,Acessorios,2,2557.3,Credito,BA,5114.6
+2024-05-06,1072,Teclado,Acessorios,5,1742.87,Credito,SP,8714.35
+2024-05-07,1071,Monitor,Acessorios,1,2490.82,Boleto,CE,2490.82
+2024-05-08,1011,Notebook,Informatica,1,2704.36,Credito,PE,2704.36
+2024-05-09,1033,Monitor,Informatica,5,2478.31,PIX,PE,12391.55
+2024-05-10,1032,Cadeira Gamer,Acessorios,1,2027.67,PIX,CE,2027.67
+2024-05-11,1047,Monitor,Informatica,1,115.27,Boleto,PE,115.27
+2024-05-12,1022,Teclado,Acessorios,1,2662.42,Credito,MG,2662.42
+2024-05-13,1061,Mouse,Perifericos,4,799.58,Debito,BA,3198.32
+2024-05-14,1087,Headset,Acessorios,4,2909.46,PIX,RJ,11637.84
+2024-05-15,1036,Headset,Perifericos,3,3429.08,Boleto,SP,10287.24
+2024-05-16,1098,Teclado,Informatica,2,2276.98,Credito,PE,4553.96
+2024-05-17,1043,Monitor,Acessorios,5,2463.52,Boleto,PR,12317.6
+2024-05-18,1085,Notebook,Informatica,5,4284.08,Debito,PE,21420.4
+2024-05-19,1090,Monitor,Perifericos,5,3819.89,PIX,PE,19099.45
+2024-05-20,1034,Teclado,Perifericos,3,4118.35,Boleto,RS,12355.05
+2024-05-21,1064,Headset,Perifericos,4,3671.26,Boleto,MG,14685.04
+2024-05-22,1098,Monitor,Informatica,3,534.69,Boleto,SP,1604.07
+2024-05-23,1046,Headset,Informatica,5,713.01,Debito,RS,3565.05
+2024-05-24,1077,Notebook,Informatica,2,2393.48,Boleto,RS,4786.96
+2024-05-25,1002,Headset,Informatica,1,1145.01,Debito,PR,1145.01
+2024-05-26,1000,Headset,Perifericos,4,2171.29,Debito,BA,8685.16
+2024-05-27,1004,Mouse,Perifericos,4,1804.93,Debito,PR,7219.72
+2024-05-28,1089,Mouse,Acessorios,3,2494.89,PIX,BA,7484.67
+2024-05-29,1013,Cadeira Gamer,Acessorios,4,3373.6,PIX,BA,13494.4
+2024-05-30,1026,Mouse,Informatica,5,3233.93,Boleto,SP,16169.65
+2024-05-31,1008,Headset,Perifericos,5,2369.49,Boleto,PE,11847.45
+2024-06-01,1078,Teclado,Perifericos,3,3709.65,PIX,SP,11128.95
+2024-06-02,1014,Headset,Perifericos,5,1967.34,Credito,MG,9836.7
+2024-06-03,1089,Teclado,Acessorios,2,4040.38,PIX,BA,8080.76
+2024-06-04,1041,Teclado,Acessorios,3,367.2,Debito,RS,1101.6
+2024-06-05,1076,Mouse,Perifericos,2,4298.24,PIX,PE,8596.48
+2024-06-06,1050,Monitor,Perifericos,1,2963.38,Debito,RJ,2963.38
+2024-06-07,1062,Notebook,Perifericos,2,1741.33,Boleto,MG,3482.66
+2024-06-08,1095,Mouse,Acessorios,1,927.34,Credito,SP,927.34
+2024-06-09,1051,Mouse,Perifericos,1,2182.37,Boleto,PR,2182.37
+2024-06-10,1095,Monitor,Perifericos,2,915.78,Debito,MG,1831.56
+2024-06-11,1003,Notebook,Informatica,3,790.18,Debito,MG,2370.54
+2024-06-12,1093,Headset,Informatica,5,2797.22,Debito,PE,13986.1
+2024-06-13,1022,Cadeira Gamer,Acessorios,5,2377.73,Credito,MG,11888.65
+2024-06-14,1014,Cadeira Gamer,Perifericos,1,3031.93,PIX,MG,3031.93
+2024-06-15,1042,Headset,Perifericos,1,4186.75,Boleto,RJ,4186.75
+2024-06-16,1028,Mouse,Informatica,3,2418.56,Boleto,CE,7255.68
+2024-06-17,1035,Notebook,Acessorios,4,2635.15,PIX,PR,10540.6
+2024-06-18,1012,Mouse,Informatica,2,448.84,Boleto,PR,897.68
+2024-06-19,1031,Teclado,Informatica,1,3243.48,Credito,PR,3243.48
+2024-06-20,1070,Mouse,Informatica,5,1829.58,Boleto,BA,9147.9
+2024-06-21,1058,Mouse,Informatica,3,4396.43,Debito,RS,13189.29
+2024-06-22,1085,Headset,Perifericos,2,3713.12,PIX,CE,7426.24
+2024-06-23,1027,Headset,Perifericos,3,2375.04,Credito,PR,7125.12
+2024-06-24,1065,Headset,Informatica,2,598.34,PIX,MG,1196.68
+2024-06-25,1041,Cadeira Gamer,Acessorios,2,3874.4,Credito,MG,7748.8
+2024-06-26,1044,Teclado,Acessorios,1,3609.03,Debito,PR,3609.03
+2024-06-27,1061,Headset,Acessorios,3,871.4,PIX,PE,2614.2
+2024-06-28,1056,Notebook,Acessorios,3,1363.99,Boleto,PR,4091.97
+2024-06-29,1005,Cadeira Gamer,Informatica,5,3580.66,Credito,MG,17903.3
+2024-06-30,1027,Monitor,Perifericos,5,874.27,PIX,BA,4371.35
+2024-07-01,1027,Notebook,Acessorios,1,4134.0,Boleto,SP,4134.0
+2024-07-02,1043,Notebook,Informatica,1,1939.15,PIX,SP,1939.15
+2024-07-03,1083,Headset,Acessorios,4,437.32,PIX,CE,1749.28
+2024-07-04,1029,Monitor,Acessorios,5,3680.08,PIX,CE,18400.4
+2024-07-05,1061,Monitor,Informatica,2,1712.12,Credito,PR,3424.24
+2024-07-06,1074,Cadeira Gamer,Perifericos,3,2392.92,Boleto,RJ,7178.76
+2024-07-07,1091,Monitor,Perifericos,1,549.75,Debito,PR,549.75
+2024-07-08,1088,Teclado,Informatica,3,61.5,Credito,PE,184.5
+2024-07-09,1061,Headset,Perifericos,3,2889.03,Credito,PR,8667.09
+2024-07-10,1096,Monitor,Informatica,4,2342.53,Credito,CE,9370.12
+2024-07-11,1000,Cadeira Gamer,Informatica,5,2691.25,Debito,SP,13456.25
+2024-07-12,1026,Teclado,Informatica,1,3582.16,Boleto,MG,3582.16
+2024-07-13,1061,Mouse,Perifericos,3,2927.4,Boleto,PR,8782.2
+2024-07-14,1076,Mouse,Informatica,1,827.74,Boleto,MG,827.74
+2024-07-15,1002,Teclado,Acessorios,2,1655.44,PIX,MG,3310.88
+2024-07-16,1069,Cadeira Gamer,Perifericos,4,4081.22,PIX,RJ,16324.88
+2024-07-17,1071,Teclado,Perifericos,2,3476.25,PIX,MG,6952.5
+2024-07-18,1026,Headset,Perifericos,1,2527.03,Debito,SP,2527.03
+2024-07-19,1008,Headset,Perifericos,1,1187.62,PIX,BA,1187.62
+2024-07-20,1061,Mouse,Acessorios,5,1394.17,Debito,BA,6970.85
+2024-07-21,1036,Monitor,Perifericos,3,3307.21,Boleto,RS,9921.63
+2024-07-22,1096,Cadeira Gamer,Perifericos,3,3837.73,PIX,PE,11513.19
+2024-07-23,1050,Mouse,Informatica,2,3037.84,PIX,PR,6075.68
+2024-07-24,1043,Monitor,Perifericos,4,3652.41,Credito,PE,14609.64
+2024-07-25,1023,Monitor,Acessorios,3,3461.62,Debito,SP,10384.86
+2024-07-26,1078,Headset,Acessorios,5,716.18,Boleto,MG,3580.9
+2024-07-27,1058,Notebook,Acessorios,2,1936.55,Credito,BA,3873.1
+2024-07-28,1031,Notebook,Acessorios,2,730.78,Credito,PE,1461.56
+2024-07-29,1095,Teclado,Perifericos,5,1096.8,Boleto,SP,5484.0
+2024-07-30,1087,Headset,Perifericos,4,3918.21,Credito,BA,15672.84
+2024-07-31,1051,Monitor,Acessorios,5,2154.37,Debito,MG,10771.85
+2024-08-01,1061,Cadeira Gamer,Acessorios,4,2432.34,Debito,PE,9729.36
+2024-08-02,1057,Notebook,Perifericos,5,844.08,PIX,BA,4220.4
+2024-08-03,1051,Monitor,Acessorios,5,1439.61,Credito,PR,7198.05
+2024-08-04,1011,Notebook,Informatica,1,1074.6,PIX,CE,1074.6
+2024-08-05,1038,Notebook,Acessorios,2,967.53,Credito,PR,1935.06
+2024-08-06,1001,Notebook,Acessorios,5,2888.93,Debito,RS,14444.65
+2024-08-07,1002,Cadeira Gamer,Informatica,5,1193.13,Debito,RS,5965.65
+2024-08-08,1055,Headset,Informatica,3,2862.47,Debito,BA,8587.41
+2024-08-09,1080,Cadeira Gamer,Perifericos,2,310.12,Credito,CE,620.24
+2024-08-10,1058,Mouse,Perifericos,3,680.9,Debito,SP,2042.7
+2024-08-11,1001,Monitor,Informatica,2,1271.7,Credito,PR,2543.4
+2024-08-12,1001,Headset,Informatica,3,2706.86,PIX,SP,8120.58
+2024-08-13,1091,Headset,Perifericos,5,3057.49,Credito,CE,15287.45
+2024-08-14,1053,Headset,Acessorios,5,2020.09,PIX,SP,10100.45
+2024-08-15,1086,Headset,Informatica,1,2033.77,Credito,CE,2033.77
+2024-08-16,1095,Cadeira Gamer,Perifericos,3,3274.1,PIX,BA,9822.3
+2024-08-17,1096,Headset,Acessorios,4,120.4,Debito,SP,481.6
+2024-08-18,1000,Teclado,Informatica,1,1567.85,PIX,PR,1567.85
+2024-08-19,1018,Monitor,Acessorios,3,3693.25,Debito,MG,11079.75
+2024-08-20,1001,Headset,Perifericos,3,2734.33,Debito,RS,8202.99
+2024-08-21,1052,Monitor,Informatica,1,1550.66,PIX,MG,1550.66
+2024-08-22,1043,Teclado,Acessorios,5,4079.59,Credito,SP,20397.95
+2024-08-23,1089,Teclado,Informatica,3,3488.17,Credito,MG,10464.51
+2024-08-24,1031,Monitor,Acessorios,5,1228.78,Boleto,PR,6143.9
+2024-08-25,1069,Notebook,Perifericos,1,2921.54,Credito,PR,2921.54
+2024-08-26,1031,Mouse,Perifericos,5,2701.09,Boleto,SP,13505.45
+2024-08-27,1067,Notebook,Informatica,2,1835.29,Credito,BA,3670.58
+2024-08-28,1054,Notebook,Acessorios,4,1682.95,Credito,MG,6731.8
+2024-08-29,1074,Cadeira Gamer,Informatica,3,1578.84,Debito,BA,4736.52
+2024-08-30,1055,Notebook,Informatica,4,2796.34,Boleto,BA,11185.36
+2024-08-31,1016,Headset,Acessorios,5,2018.72,Credito,CE,10093.6
+2024-09-01,1037,Cadeira Gamer,Acessorios,3,3751.79,Boleto,RJ,11255.37
+2024-09-02,1023,Cadeira Gamer,Acessorios,5,3029.73,Debito,SP,15148.65
+2024-09-03,1068,Teclado,Perifericos,2,361.2,Debito,RS,722.4
+2024-09-04,1097,Notebook,Informatica,1,2898.75,Boleto,PR,2898.75
+2024-09-05,1069,Teclado,Informatica,3,1256.61,Debito,PR,3769.83
+2024-09-06,1085,Monitor,Perifericos,2,2688.01,PIX,SP,5376.02
+2024-09-07,1010,Mouse,Acessorios,2,3076.59,PIX,CE,6153.18
+2024-09-08,1015,Cadeira Gamer,Perifericos,3,1077.19,Debito,PE,3231.57
+2024-09-09,1096,Monitor,Perifericos,5,2083.02,PIX,PE,10415.1
+2024-09-10,1072,Monitor,Perifericos,2,896.95,Credito,PE,1793.9
+2024-09-11,1058,Headset,Informatica,4,282.91,Boleto,CE,1131.64
+2024-09-12,1069,Mouse,Perifericos,2,1734.22,Credito,RS,3468.44
+2024-09-13,1079,Monitor,Informatica,5,1665.1,Boleto,PR,8325.5
+2024-09-14,1092,Monitor,Informatica,5,4479.89,Debito,SP,22399.45
+2024-09-15,1002,Mouse,Informatica,4,2036.27,Credito,CE,8145.08
+2024-09-16,1019,Mouse,Acessorios,2,1534.38,Debito,PR,3068.76
+2024-09-17,1058,Monitor,Informatica,5,2633.11,Debito,BA,13165.55
+2024-09-18,1035,Mouse,Informatica,3,445.01,Boleto,MG,1335.03
+2024-09-19,1018,Monitor,Acessorios,1,4329.41,Boleto,MG,4329.41
+2024-09-20,1089,Monitor,Informatica,1,2875.57,Boleto,CE,2875.57
+2024-09-21,1066,Headset,Perifericos,1,3409.03,Credito,PR,3409.03
+2024-09-22,1018,Notebook,Perifericos,2,808.63,PIX,RJ,1617.26
+2024-09-23,1019,Monitor,Informatica,4,1872.18,Boleto,RS,7488.72
+2024-09-24,1095,Teclado,Acessorios,5,1930.97,Boleto,PE,9654.85
+2024-09-25,1070,Cadeira Gamer,Perifericos,3,3707.04,Credito,RS,11121.12
+2024-09-26,1051,Notebook,Acessorios,3,55.5,Boleto,RS,166.5
+2024-09-27,1032,Notebook,Acessorios,2,1388.8,Credito,CE,2777.6
+2024-09-28,1039,Notebook,Perifericos,1,4416.5,Debito,BA,4416.5
+2024-09-29,1038,Headset,Acessorios,2,2163.25,Boleto,RS,4326.5
+2024-09-30,1081,Monitor,Perifericos,4,1752.24,Boleto,MG,7008.96
+2024-10-01,1000,Headset,Acessorios,4,583.24,Debito,BA,2332.96
+2024-10-02,1010,Monitor,Perifericos,5,4385.03,Debito,SP,21925.15
+2024-10-03,1091,Headset,Informatica,5,139.12,Debito,RS,695.6
+2024-10-04,1056,Headset,Perifericos,4,3330.45,Boleto,RS,13321.8
+2024-10-05,1088,Cadeira Gamer,Perifericos,4,3470.27,PIX,SP,13881.08
+2024-10-06,1049,Teclado,Perifericos,4,1134.27,PIX,RS,4537.08
+2024-10-07,1022,Headset,Perifericos,2,3038.44,PIX,SP,6076.88
+2024-10-08,1030,Cadeira Gamer,Acessorios,4,463.53,Boleto,BA,1854.12
+2024-10-09,1093,Mouse,Informatica,3,1193.86,Debito,MG,3581.58
+2024-10-10,1041,Teclado,Perifericos,1,3556.16,Boleto,SP,3556.16
+2024-10-11,1098,Headset,Acessorios,4,3897.85,Debito,RJ,15591.4
+2024-10-12,1006,Notebook,Informatica,1,2757.76,Boleto,CE,2757.76
+2024-10-13,1015,Mouse,Informatica,2,2305.43,Boleto,CE,4610.86
+2024-10-14,1089,Mouse,Informatica,1,758.9,Debito,SP,758.9
+2024-10-15,1059,Cadeira Gamer,Informatica,2,330.84,PIX,CE,661.68
+2024-10-16,1001,Mouse,Perifericos,3,573.54,Debito,RS,1720.62
+2024-10-17,1000,Teclado,Perifericos,2,1061.74,Credito,PE,2123.48
+2024-10-18,1047,Headset,Acessorios,2,1570.45,Credito,PE,3140.9
+2024-10-19,1011,Headset,Acessorios,5,1745.05,Debito,CE,8725.25
+2024-10-20,1068,Notebook,Acessorios,4,1591.13,Boleto,BA,6364.52
+2024-10-21,1036,Cadeira Gamer,Informatica,4,1113.8,Credito,PR,4455.2
+2024-10-22,1031,Notebook,Informatica,3,2318.27,Credito,BA,6954.81
+2024-10-23,1008,Mouse,Perifericos,3,3722.52,Boleto,PR,11167.56
+2024-10-24,1098,Notebook,Informatica,4,1294.68,Boleto,PE,5178.72
+2024-10-25,1018,Teclado,Informatica,5,4243.62,PIX,PE,21218.1
+2024-10-26,1047,Headset,Informatica,4,3936.35,Boleto,SP,15745.4
+2024-10-27,1079,Mouse,Acessorios,5,769.85,Debito,MG,3849.25
+2024-10-28,1002,Notebook,Acessorios,3,3548.93,Debito,RJ,10646.79
+2024-10-29,1019,Cadeira Gamer,Perifericos,1,2606.91,PIX,BA,2606.91
+2024-10-30,1023,Teclado,Informatica,3,2571.26,Credito,RS,7713.78
+2024-10-31,1053,Teclado,Informatica,3,1790.14,Credito,PR,5370.42
+2024-11-01,1032,Notebook,Perifericos,2,2280.13,Boleto,CE,4560.26
+2024-11-02,1023,Headset,Informatica,2,1817.45,Debito,RS,3634.9
+2024-11-03,1074,Notebook,Informatica,2,2451.81,Credito,MG,4903.62
+2024-11-04,1071,Mouse,Acessorios,2,2844.38,PIX,PR,5688.76
+2024-11-05,1035,Notebook,Perifericos,5,3050.65,PIX,BA,15253.25
+2024-11-06,1037,Teclado,Perifericos,4,2419.54,Debito,SP,9678.16
+2024-11-07,1083,Notebook,Perifericos,1,3260.33,PIX,RS,3260.33
+2024-11-08,1098,Headset,Perifericos,3,678.69,PIX,MG,2036.07
+2024-11-09,1088,Cadeira Gamer,Acessorios,5,993.32,Debito,BA,4966.6
+2024-11-10,1098,Monitor,Acessorios,1,3693.37,Boleto,PE,3693.37
+2024-11-11,1024,Notebook,Informatica,5,1485.25,Boleto,PE,7426.25
+2024-11-12,1092,Headset,Informatica,5,151.88,PIX,BA,759.4
+2024-11-13,1017,Headset,Informatica,3,734.37,Boleto,BA,2203.11
+2024-11-14,1081,Cadeira Gamer,Informatica,4,1045.08,Boleto,BA,4180.32
+2024-11-15,1065,Teclado,Acessorios,2,4310.09,PIX,PR,8620.18
+2024-11-16,1053,Headset,Perifericos,4,2600.03,Boleto,BA,10400.12
+2024-11-17,1034,Headset,Acessorios,3,4200.65,PIX,RS,12601.95
+2024-11-18,1079,Headset,Informatica,3,2609.48,Credito,MG,7828.44
+2024-11-19,1060,Headset,Acessorios,3,2183.13,Debito,PR,6549.39
+2024-11-20,1040,Mouse,Perifericos,1,1446.09,Debito,BA,1446.09
+2024-11-21,1099,Mouse,Perifericos,4,2748.35,Boleto,RJ,10993.4
+2024-11-22,1032,Teclado,Acessorios,4,669.43,Boleto,CE,2677.72
+2024-11-23,1067,Notebook,Acessorios,5,4047.26,Boleto,RJ,20236.3
+2024-11-24,1032,Headset,Acessorios,5,3740.53,Debito,MG,18702.65
+2024-11-25,1013,Cadeira Gamer,Informatica,5,1463.01,Credito,PE,7315.05
+2024-11-26,1020,Notebook,Acessorios,3,4289.95,Credito,SP,12869.85
+2024-11-27,1047,Cadeira Gamer,Acessorios,4,3722.14,Debito,SP,14888.56
+2024-11-28,1019,Notebook,Acessorios,3,3015.07,Credito,CE,9045.21
+2024-11-29,1007,Teclado,Perifericos,1,591.84,Debito,PE,591.84
+2024-11-30,1006,Headset,Perifericos,5,2178.14,Credito,PR,10890.7
+2024-12-01,1066,Headset,Informatica,3,2302.18,PIX,PR,6906.54
+2024-12-02,1016,Monitor,Informatica,3,1084.85,PIX,PR,3254.55
+2024-12-03,1032,Cadeira Gamer,Perifericos,1,405.85,Debito,SP,405.85
+2024-12-04,1047,Notebook,Perifericos,2,3506.42,Credito,RJ,7012.84
+2024-12-05,1075,Notebook,Perifericos,4,593.06,Boleto,SP,2372.24
+2024-12-06,1058,Mouse,Acessorios,2,2694.59,Credito,RS,5389.18
+2024-12-07,1085,Monitor,Acessorios,5,4217.2,PIX,BA,21086.0
+2024-12-08,1021,Mouse,Perifericos,3,3948.67,PIX,PR,11846.01
+2024-12-09,1029,Mouse,Acessorios,1,1286.0,Credito,RJ,1286.0
+2024-12-10,1037,Mouse,Acessorios,1,3838.95,Credito,MG,3838.95
+2024-12-11,1050,Cadeira Gamer,Informatica,4,51.48,Boleto,CE,205.92
+2024-12-12,1053,Cadeira Gamer,Perifericos,2,128.71,Boleto,MG,257.42
+2024-12-13,1007,Teclado,Perifericos,4,2731.36,Credito,BA,10925.44
+2024-12-14,1026,Teclado,Acessorios,3,1673.35,Credito,RJ,5020.05
+2024-12-15,1026,Mouse,Perifericos,4,1769.75,Credito,SP,7079.0
+2024-12-16,1097,Monitor,Informatica,1,2561.76,Credito,SP,2561.76
+2024-12-17,1020,Notebook,Informatica,1,903.43,Debito,RS,903.43
+2024-12-18,1029,Cadeira Gamer,Informatica,5,992.31,Credito,RS,4961.55
+2024-12-19,1096,Monitor,Perifericos,5,2206.48,Boleto,SP,11032.4
+2024-12-20,1027,Headset,Perifericos,3,3406.43,PIX,MG,10219.29
+2024-12-21,1063,Cadeira Gamer,Perifericos,2,2806.76,Debito,CE,5613.52
+2024-12-22,1096,Cadeira Gamer,Perifericos,4,1373.23,Credito,PR,5492.92
+2024-12-23,1068,Teclado,Perifericos,3,1965.0,PIX,MG,5895.0
+2024-12-24,1060,Notebook,Informatica,5,809.46,Debito,CE,4047.3
+2024-12-25,1047,Notebook,Acessorios,4,382.1,PIX,RS,1528.4
+2024-12-26,1018,Headset,Informatica,5,3533.0,Credito,BA,17665.0
+2024-12-27,1003,Headset,Perifericos,4,1230.97,Credito,CE,4923.88
+2024-12-28,1034,Cadeira Gamer,Informatica,2,841.06,Boleto,SP,1682.12
+2024-12-29,1063,Mouse,Perifericos,3,3127.7,Credito,RS,9383.1
+2024-12-30,1048,Teclado,Perifericos,4,2800.33,Credito,RS,11201.32
+2024-12-31,1016,Teclado,Informatica,1,2867.69,Debito,PR,2867.69
+2025-01-01,1043,Cadeira Gamer,Perifericos,1,1068.58,Boleto,SP,1068.58
+2025-01-02,1091,Monitor,Acessorios,4,1085.27,Debito,PR,4341.08
+2025-01-03,1029,Mouse,Perifericos,4,1032.57,PIX,SP,4130.28
+2025-01-04,1092,Cadeira Gamer,Acessorios,4,823.2,Credito,PR,3292.8
+2025-01-05,1045,Mouse,Acessorios,1,2967.97,PIX,CE,2967.97
+2025-01-06,1005,Mouse,Perifericos,1,3823.67,Debito,MG,3823.67
+2025-01-07,1098,Mouse,Informatica,4,3273.21,Credito,BA,13092.84
+2025-01-08,1036,Cadeira Gamer,Acessorios,5,3574.82,Credito,BA,17874.1
+2025-01-09,1023,Teclado,Informatica,5,1851.35,Debito,SP,9256.75
+2025-01-10,1092,Teclado,Acessorios,2,2960.64,Debito,RJ,5921.28
+2025-01-11,1045,Mouse,Perifericos,3,1626.35,Debito,PE,4879.05
+2025-01-12,1052,Monitor,Perifericos,5,2388.5,Debito,RS,11942.5
+2025-01-13,1094,Notebook,Acessorios,1,2193.28,Debito,RS,2193.28
+2025-01-14,1098,Cadeira Gamer,Perifericos,5,837.15,Credito,SP,4185.75
+2025-01-15,1059,Notebook,Acessorios,2,1772.5,Debito,CE,3545.0
+2025-01-16,1096,Monitor,Perifericos,2,4339.01,Credito,PR,8678.02
+2025-01-17,1062,Cadeira Gamer,Informatica,3,1156.18,Credito,RJ,3468.54
+2025-01-18,1084,Mouse,Perifericos,5,645.43,Debito,MG,3227.15
+2025-01-19,1031,Teclado,Informatica,1,1912.68,Debito,PR,1912.68
+2025-01-20,1086,Notebook,Perifericos,1,3567.0,Boleto,PR,3567.0
+2025-01-21,1032,Headset,Informatica,4,2640.56,Credito,SP,10562.24
+2025-01-22,1066,Headset,Perifericos,1,3080.34,Debito,SP,3080.34
+2025-01-23,1017,Monitor,Informatica,3,894.14,Debito,CE,2682.42
+2025-01-24,1024,Mouse,Acessorios,3,2804.32,Debito,RS,8412.96
+2025-01-25,1094,Notebook,Acessorios,1,1489.58,Boleto,SP,1489.58
+2025-01-26,1053,Mouse,Informatica,1,3762.65,Boleto,SP,3762.65
+2025-01-27,1057,Notebook,Perifericos,4,2850.38,PIX,SP,11401.52
+2025-01-28,1066,Monitor,Informatica,1,934.91,Credito,CE,934.91
+2025-01-29,1045,Monitor,Perifericos,4,337.54,PIX,RS,1350.16
+2025-01-30,1023,Headset,Acessorios,4,239.72,Debito,MG,958.88
+2025-01-31,1031,Mouse,Perifericos,1,1702.77,Boleto,MG,1702.77
+2025-02-01,1046,Cadeira Gamer,Acessorios,2,1233.04,Boleto,PE,2466.08
+2025-02-02,1085,Headset,Perifericos,2,2925.1,PIX,PE,5850.2
+2025-02-03,1022,Mouse,Perifericos,4,2272.04,Boleto,SP,9088.16
+2025-02-04,1065,Headset,Perifericos,1,1233.79,Debito,PE,1233.79
+2025-02-05,1026,Cadeira Gamer,Informatica,2,714.11,Boleto,RS,1428.22
+2025-02-06,1001,Teclado,Informatica,1,616.04,PIX,CE,616.04
+2025-02-07,1089,Teclado,Acessorios,1,3897.74,Debito,MG,3897.74
+2025-02-08,1016,Teclado,Acessorios,1,1133.48,PIX,PR,1133.48
+2025-02-09,1032,Teclado,Informatica,5,2950.11,Boleto,MG,14750.55
+2025-02-10,1008,Notebook,Acessorios,1,3657.55,PIX,MG,3657.55
+2025-02-11,1042,Teclado,Informatica,5,2782.66,PIX,RS,13913.3
+2025-02-12,1047,Cadeira Gamer,Perifericos,4,3875.07,Credito,PE,15500.28
+2025-02-13,1038,Monitor,Acessorios,2,1796.15,Boleto,PR,3592.3
+2025-02-14,1092,Monitor,Acessorios,2,4305.19,Boleto,RS,8610.38
+2025-02-15,1041,Notebook,Informatica,2,642.5,PIX,SP,1285.0
+2025-02-16,1025,Teclado,Acessorios,2,504.57,Credito,CE,1009.14
+2025-02-17,1098,Teclado,Acessorios,2,2981.18,Boleto,BA,5962.36
+2025-02-18,1049,Teclado,Perifericos,2,4245.6,Debito,MG,8491.2
+2025-02-19,1024,Headset,Acessorios,2,3649.53,PIX,BA,7299.06
+2025-02-20,1023,Mouse,Perifericos,4,390.06,Boleto,CE,1560.24
+2025-02-21,1012,Headset,Informatica,1,1293.19,Debito,CE,1293.19
+2025-02-22,1059,Mouse,Acessorios,3,4189.92,Boleto,RS,12569.76
+2025-02-23,1006,Teclado,Perifericos,5,1176.11,Debito,RS,5880.55
+2025-02-24,1056,Teclado,Informatica,3,3526.21,PIX,RS,10578.63
+2025-02-25,1035,Headset,Acessorios,3,3721.84,Boleto,BA,11165.52
+2025-02-26,1044,Headset,Informatica,1,2254.76,Boleto,RS,2254.76
+2025-02-27,1019,Mouse,Acessorios,1,1769.25,Credito,CE,1769.25
+2025-02-28,1064,Monitor,Informatica,1,2053.05,PIX,SP,2053.05
+2025-03-01,1007,Mouse,Informatica,2,1059.99,Debito,RS,2119.98
+2025-03-02,1015,Headset,Perifericos,4,4007.79,Boleto,RJ,16031.16
+2025-03-03,1013,Cadeira Gamer,Informatica,2,2055.26,Boleto,PE,4110.52
+2025-03-04,1075,Headset,Acessorios,4,3976.94,Debito,BA,15907.76
+2025-03-05,1086,Cadeira Gamer,Acessorios,4,520.34,PIX,RJ,2081.36
+2025-03-06,1014,Notebook,Perifericos,3,4447.82,Credito,RS,13343.46
+2025-03-07,1091,Headset,Acessorios,3,2022.57,Credito,CE,6067.71
+2025-03-08,1097,Notebook,Acessorios,4,262.85,Boleto,SP,1051.4
+2025-03-09,1065,Monitor,Acessorios,4,219.2,Debito,MG,876.8
+2025-03-10,1031,Mouse,Informatica,2,3370.62,Boleto,PR,6741.24
+2025-03-11,1086,Cadeira Gamer,Informatica,2,2982.71,Debito,PE,5965.42
+2025-03-12,1062,Mouse,Acessorios,3,3619.48,Credito,PR,10858.44
+2025-03-13,1085,Notebook,Perifericos,1,518.89,PIX,RS,518.89
+2025-03-14,1050,Cadeira Gamer,Informatica,4,208.29,Debito,PE,833.16
+2025-03-15,1024,Mouse,Perifericos,2,2313.18,Credito,PE,4626.36
+2025-03-16,1057,Headset,Acessorios,3,1774.8,Boleto,SP,5324.4
+2025-03-17,1062,Teclado,Acessorios,2,2105.66,Debito,PE,4211.32
+2025-03-18,1061,Notebook,Informatica,4,4462.57,PIX,BA,17850.28
+2025-03-19,1021,Mouse,Acessorios,4,4369.84,Boleto,RJ,17479.36
+2025-03-20,1057,Notebook,Informatica,5,4243.3,Boleto,RJ,21216.5
+2025-03-21,1057,Notebook,Acessorios,1,3538.1,Credito,RJ,3538.1
+2025-03-22,1085,Cadeira Gamer,Acessorios,5,1629.04,Debito,BA,8145.2
+2025-03-23,1048,Cadeira Gamer,Informatica,3,1883.98,Boleto,PR,5651.94
+2025-03-24,1051,Teclado,Informatica,2,2495.79,PIX,SP,4991.58
+2025-03-25,1041,Headset,Informatica,3,3745.88,Debito,PE,11237.64
+2025-03-26,1069,Notebook,Acessorios,4,355.77,PIX,BA,1423.08
+2025-03-27,1014,Mouse,Acessorios,5,1938.12,Boleto,RJ,9690.6
+2025-03-28,1053,Monitor,Perifericos,5,417.65,PIX,RS,2088.25
+2025-03-29,1059,Notebook,Informatica,5,2340.23,Credito,MG,11701.15
+2025-03-30,1096,Notebook,Acessorios,3,4050.11,PIX,PE,12150.33
+2025-03-31,1007,Teclado,Acessorios,4,3532.06,Debito,BA,14128.24
+2025-04-01,1052,Headset,Informatica,2,1063.9,PIX,CE,2127.8
+2025-04-02,1059,Monitor,Perifericos,2,4393.16,PIX,BA,8786.32
+2025-04-03,1004,Cadeira Gamer,Informatica,3,3019.71,Credito,SP,9059.13
+2025-04-04,1067,Cadeira Gamer,Perifericos,5,96.4,PIX,SP,482.0
+2025-04-05,1005,Mouse,Acessorios,1,1186.59,PIX,BA,1186.59
+2025-04-06,1095,Monitor,Perifericos,3,1210.17,Boleto,RJ,3630.51
+2025-04-07,1093,Cadeira Gamer,Acessorios,3,358.18,Boleto,MG,1074.54
+2025-04-08,1046,Mouse,Informatica,4,4321.23,Debito,PE,17284.92
+2025-04-09,1098,Headset,Informatica,2,2178.24,Boleto,SP,4356.48
+2025-04-10,1054,Mouse,Informatica,3,4036.37,Boleto,PE,12109.11
+2025-04-11,1039,Cadeira Gamer,Perifericos,3,1483.86,Boleto,RJ,4451.58
+2025-04-12,1051,Teclado,Acessorios,5,607.29,Boleto,PE,3036.45
+2025-04-13,1015,Teclado,Informatica,5,2160.8,Credito,RS,10804.0
+2025-04-14,1012,Teclado,Informatica,1,557.11,Boleto,SP,557.11
+2025-04-15,1029,Cadeira Gamer,Acessorios,4,2212.77,Credito,RJ,8851.08
+2025-04-16,1018,Teclado,Informatica,1,4145.32,Credito,RJ,4145.32
+2025-04-17,1016,Monitor,Acessorios,5,2367.42,Boleto,MG,11837.1
+2025-04-18,1062,Headset,Acessorios,2,2793.42,PIX,MG,5586.84
+2025-04-19,1018,Mouse,Acessorios,5,747.04,Credito,RS,3735.2
+2025-04-20,1091,Mouse,Acessorios,4,244.62,PIX,RJ,978.48
+2025-04-21,1057,Cadeira Gamer,Acessorios,5,543.1,PIX,PR,2715.5
+2025-04-22,1054,Teclado,Perifericos,4,2713.47,Boleto,RJ,10853.88
+2025-04-23,1089,Teclado,Informatica,4,472.8,Debito,MG,1891.2
+2025-04-24,1089,Notebook,Perifericos,4,1723.17,Boleto,PR,6892.68
+2025-04-25,1061,Headset,Informatica,4,2497.91,Debito,SP,9991.64
+2025-04-26,1022,Monitor,Perifericos,4,1779.5,Debito,SP,7118.0
+2025-04-27,1008,Mouse,Acessorios,2,778.39,Boleto,PE,1556.78
+2025-04-28,1011,Notebook,Informatica,1,1268.37,Boleto,BA,1268.37
+2025-04-29,1000,Notebook,Informatica,3,4181.01,Debito,MG,12543.03
+2025-04-30,1057,Cadeira Gamer,Perifericos,1,3058.12,Boleto,BA,3058.12
+2025-05-01,1000,Mouse,Perifericos,4,2257.41,Debito,PR,9029.64
+2025-05-02,1033,Cadeira Gamer,Informatica,2,106.58,PIX,MG,213.16
+2025-05-03,1095,Monitor,Perifericos,5,4466.25,Boleto,RS,22331.25
+2025-05-04,1047,Notebook,Perifericos,2,3037.97,PIX,RJ,6075.94
+2025-05-05,1088,Notebook,Perifericos,4,1460.31,Credito,RS,5841.24
+2025-05-06,1000,Headset,Acessorios,2,3962.75,PIX,PR,7925.5
+2025-05-07,1015,Monitor,Acessorios,2,1200.02,PIX,MG,2400.04
+2025-05-08,1060,Notebook,Perifericos,4,2470.87,Debito,CE,9883.48
+2025-05-09,1063,Monitor,Perifericos,2,2880.51,PIX,PR,5761.02
+2025-05-10,1062,Mouse,Acessorios,3,1033.73,Boleto,CE,3101.19
+2025-05-11,1068,Teclado,Acessorios,3,4403.87,Debito,RJ,13211.61
+2025-05-12,1021,Notebook,Informatica,2,3379.45,Credito,SP,6758.9
+2025-05-13,1092,Headset,Informatica,5,2532.27,Boleto,SP,12661.35
+2025-05-14,1066,Mouse,Acessorios,4,853.65,Credito,PR,3414.6
